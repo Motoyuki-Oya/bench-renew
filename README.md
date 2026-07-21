@@ -77,6 +77,8 @@ npm start               # ベンチマーク実行
 | Go         | ~1226ms    | ~1077ms  |
 | TypeScript | ~886ms     | N/A      |
 
+元の Java / Kotlin 実装との比較レポートは [REPORT.md](./REPORT.md) を参照してください。
+
 ## ライセンス
 
 元リポジトリ [Motoyuki-Oya/bench](https://github.com/Motoyuki-Oya/bench) に準じます。
