@@ -22,6 +22,10 @@ func measure(iterations int, task func() int) []int64 {
 }
 
 func report(name string, times []int64) {
+	if len(times) == 0 {
+		fmt.Printf("%s: no measurements\n", name)
+		return
+	}
 	var sum, max, min int64
 	min = times[0]
 	for _, t := range times {

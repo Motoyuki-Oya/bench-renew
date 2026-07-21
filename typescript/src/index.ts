@@ -21,6 +21,10 @@ function measure(iterations: number, task: () => number): number[] {
 }
 
 function report(name: string, times: number[]): void {
+  if (times.length === 0) {
+    console.log(`${name}: no measurements`);
+    return;
+  }
   const sum = times.reduce((a, b) => a + b, 0);
   const avg = Math.round(sum / times.length);
   const max = Math.max(...times);

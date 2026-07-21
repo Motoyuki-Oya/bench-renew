@@ -22,6 +22,10 @@ fn measure<F: Fn() -> usize>(iterations: usize, task: F) -> Vec<u128> {
 }
 
 fn report(name: &str, times: &[u128]) {
+    if times.is_empty() {
+        println!("{name}: no measurements");
+        return;
+    }
     let sum: u128 = times.iter().sum();
     let avg = sum / times.len() as u128;
     let max = times.iter().copied().max().unwrap_or(0);
