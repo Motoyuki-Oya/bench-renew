@@ -1,0 +1,14 @@
+# Rust
+/rust/target/
+
+# Go
+/go/bin/
+
+# Node / TypeScript
+/typescript/node_modules/
+/typescript/dist/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
